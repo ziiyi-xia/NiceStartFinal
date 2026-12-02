@@ -21,12 +21,12 @@ class Signup : AppCompatActivity() {
     }
 
     fun openMain(v: View) {
-        val intent = Intent(this@Signup, MainActivity::class.java)
+        val intent = Intent(this@Signup, Login::class.java)
         startActivity(intent)
     }
 
     fun openSignup(v: View) {
-        val intent = Intent(this@Signup, MainActivity::class.java)
+        val intent = Intent(this@Signup, Login::class.java)
         startActivity(intent)
     }
 }

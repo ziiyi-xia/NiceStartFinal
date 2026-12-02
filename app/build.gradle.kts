@@ -42,4 +42,6 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
+    //COIL BEST
+    implementation("io.coil-kt:coil-compose:2.7.0")
 }
